@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Camera</title>
+</head>
+<body>
+
+<h1>Test caméra</h1>
+
+<button id="btn">Démarrer</button>
+
+<div id="result"></div>
+
+<script>
+
+document.getElementById('btn').onclick = async () => {
+
+  const result = document.getElementById('result');
+
+  result.innerHTML =
+    'SecureContext : ' + window.isSecureContext +
+    '<br>mediaDevices : ' + typeof navigator.mediaDevices;
+
+};
+
+</script>
+
+</body>
+</html>
